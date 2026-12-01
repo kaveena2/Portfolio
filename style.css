@@ -1,0 +1,124 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+    color: #123b66;
+}
+
+/* Header Styling */
+header {
+    background-color: #123b66;
+    padding: 20px 50px;
+}
+
+/* Navigation Styling */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Navigation List Styling */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Navigation Links Styling */
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+/* Logo Styling */
+nav h2 {
+    color: white;
+    font-size: 26px;
+}
+/* Navigation Hover Effect */
+nav ul li a:hover {
+    color: #60a5fa;
+    transition: 0.3s;
+}
+/* Home Section */
+#home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    justify-content: space-between;
+}
+/* Home Content */
+.home-content {
+    max-width: 650px;
+}
+
+/* Small Heading */
+.home-content h3 {
+    font-size: 24px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+/* Main Heading */
+.home-content h1 {
+    font-size: 50px;
+    color: #123b66;
+    margin-bottom: 15px;
+}
+
+/* Professional Title */
+.home-content h2 {
+    font-size: 25px;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+/* Introduction */
+.home-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+/* Contact Button */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Button Hover Effect */
+.btn:hover {
+    background-color: #123b66;
+    transform: translateY(-3px);
+}
+
+/* Home Image */
+.home-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile {
+    width: 380px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #2563eb;
+}
