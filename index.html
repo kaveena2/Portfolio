@@ -3,50 +3,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kaveena Gaguli|MyPortfolio</title>
+    <title>Kaveena Gaguli | Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
+    <!-- Header & Navigation -->
     <header>
         <nav>
-            <h2>Kaveena</h2>
-            <ul>
+            <a href="#home" class="logo">Kaveena<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
         </nav>
     </header>
+
     <!-- Home Section -->
+    <section id="home">
+        <div class="home-content">
+            <span class="greeting">Hello, I'm</span>
+            <h1>Kaveena Gaguli</h1>
+            <h2 class="role">Software Engineering Undergraduate</h2>
+            <p>
+                I am passionate about software development, modern web technologies,
+                and building clean, practical solutions to real-world problems.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/kaveena2" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/kaveenacvs" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:kaveenagaguli2@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
 
-<!-- Home Section -->
-<section id="home">
+        <div class="home-image">
+            <img src="img/image.jpg" alt="Kaveena Gaguli" class="profile">
+        </div>
+    </section>
 
-    <div class="home-content">
+    <!-- About Section -->
+    <section id="about" class="section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Get to know my background and what drives my work</p>
+            </div>
+            <div class="about-card">
+                <p>
+                    I am a Software Engineering Undergraduate based in Sri Lanka with a strong
+                    interest in software development, UI design, and problem solving. I enjoy
+                    learning new tools and frameworks while turning ideas into structured,
+                    user-friendly applications.
+                </p>
+            </div>
+        </div>
+    </section>
 
-        <h3>Hello, I'm</h3>
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Skills</h2>
+                <p>Technologies and languages I work with</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-box">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="skill-box">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="skill-box">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-box">
+                    <i class="fab fa-java"></i>
+                    <span>Java</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <h1>Kaveena Gaguli</h1>
+    <!-- Projects Section -->
+    <section id="projects" class="section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <p>A few academic and personal builds (update with your own repositories)</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Web</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            Responsive portfolio built to showcase skills, profile, and contact
+                            information with clean navigation and interactive elements.
+                        </p>
+                    </div>
+                    <div class="project-footer">
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://github.com/kaveena2" target="_blank" rel="noopener noreferrer" class="project-link">
+                            GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
 
-        <h2>Software Engineering Undergraduate</h2>
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Java</span>
+                        <h3>Student Management System</h3>
+                        <p>
+                            Object-oriented Java application designed to manage student records,
+                            courses, and basic administrative workflows cleanly.
+                        </p>
+                    </div>
+                    <div class="project-footer">
+                        <div class="tech-stack">
+                            <span>Java</span>
+                            <span>OOP</span>
+                        </div>
+                        <a href="https://github.com/kaveena2" target="_blank" rel="noopener noreferrer" class="project-link">
+                            GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
 
-        <p>
-            I am passionate about software development,
-            technology and creating innovative solutions.
-        </p>
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">Frontend</span>
+                        <h3>Interactive Task & Study Tracker</h3>
+                        <p>
+                            Lightweight web interface for organizing daily study tasks, priorities,
+                            and completion status in the browser.
+                        </p>
+                    </div>
+                    <div class="project-footer">
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                        <a href="https://github.com/kaveena2" target="_blank" rel="noopener noreferrer" class="project-link">
+                            GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
 
-        <a href="#contact" class="btn">Contact Me</a>
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Me</h2>
+                <p>Feel free to reach out for internships, collaborations, or inquiries</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:kaveenagaguli2@gmail.com">kaveenagaguli2@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Sri Lanka</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/kaveenacvs" target="_blank" rel="noopener noreferrer">
+                                linkedin.com/in/kaveenacvs
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-    </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
 
-    <!-- Profile Image -->
-    <div class="home-image">
-        <img src="img/image.jpg" alt="Kaveena Gaguli" class="profile">
-    </div>
+    <!-- Footer Section -->
+    <footer>
+        <p>© 2026 Kaveena Gaguli. All Rights Reserved.</p>
+    </footer>
 
-
-
-</section>
+    <script src="app.js"></script>
 </body>
 </html>
